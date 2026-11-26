@@ -1,17 +1,16 @@
 # sprint9_-experimento_A-B_pagina_inicio_landing-page
-Se ejecutó un experimento A/B en la página de inicio (landing page), comparando dos versiones (A y B) con el objetivo de mejorar la tasa de conversión y el valor económico por usuario.
-La empresa necesita una decisión basada en datos para definir qué versión implementar, considerando la tasa de conversión, el gasto promedio y el comportamiento por canal de tráfico y tipo de usuario.
 
-dataset:
+An A/B experiment was run on the landing page, comparing two versions (A and B) with the goal of improving the conversion rate and economic value per user. The business needs a data-driven decision to determine which version to roll out, taking into account conversion rate, average spend, and behavior across traffic channels and user types.
 
-/datasets/landing_experiment.csv: información de usuarios expuestos a las versiones A y B, incluyendo región, dispositivo, fuente de tráfico, tipo de usuario, conversión y gasto.
+Dataset:
+/datasets/landing_experiment.csv: data on users exposed to versions A and B, including region, device, traffic source, user type, conversion, and spend.
 
-Objetivo:
-Explorar, validar y analizar estadísticamente el experimento A/B para identificar diferencias significativas entre las páginas y traducir los resultados en recomendaciones para el negocio.
+Objective: Explore, validate, and statistically analyze the A/B experiment to identify significant differences between the pages and translate the findings into actionable business recommendations.
 
-Preguntas del negocio
-¿Existe una diferencia significativa en el gasto promedio por usuario convertido entre ambas versiones?
-¿Qué versión de la página (A o B) genera mayor tasa de conversión?
-¿La conversión depende de la fuente de tráfico?
-¿El tipo de usuario (nuevo o recurrente) influye en la conversión?
-¿Qué hallazgos o insights permiten optimizar la estrategia de marketing y el diseño de la página de inicio (landing page)?
+Business Questions:
+
+Is there a statistically significant difference in average spend per converted user between the two versions?
+Which page version (A or B) generates a higher conversion rate?
+Does conversion depend on the traffic source?
+Does user type (new vs. returning) influence conversion?
+What findings or insights can help optimize the marketing strategy and landing page design?
